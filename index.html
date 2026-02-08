@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora Virtual</title>
+ <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body>
+<div class="container">
+  <h1>Calculadora JavaScript 🧮</h1>
+
+  <div class="form-group">
+<input type="number" id="num1" placeholder="Resultado / Primer número">
+<input type="number" id="num2" placeholder="Nuevo número">
+
+<div id="contenedor">
+</div>
+
+<select id="tipo">
+  <option value="suma">Sumar</option>
+  <option value="resta">Restar</option>
+  <option value="multiplicar">Multiplicar</option>
+  <option value="dividir">Dividir</option>
+</select>
+
+<br><br>
+<br><br>
+
+<button onclick="calcular()">Calcular</button>
+<button onclick="limpiarTodo()">Limpiar</button>
+
+<h3>Resultado: <span id="resultado">0</span></h3>
+
+<h3>Historial</h3>
+<ul id="historial"></ul>
+
+<script src="assets/js/app.js"></script>
+
+</body>
+</html>
